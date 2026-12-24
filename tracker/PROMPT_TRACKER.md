@@ -2,9 +2,9 @@
 
 Project: `cloudivision`
 Created at: `2026-08-21`
-Updated at: `2026-12-24T15:53:16Z`
-Last executed prompt: `75`
-Next prompt: `76`
+Updated at: `2026-12-24T15:58:00Z`
+Last executed prompt: `76`
+Next prompt: `77`
 
 ## How to update
 
@@ -144,7 +144,7 @@ Replace `21` with the last prompt that was successfully executed.
 | 73 | done | Examples | More Real-World Examples | `prompts/73-more-real-world-examples.md` | Added eight runnable application and release examples with tests, Dockerfiles where applicable, typed cloudivision resources, exact evaluation commands, documentation, and Go-example conformance coverage. |
 | 74 | done | Release | v0.2 Final Gate | `prompts/74-v0-2-final-gate.md` | Completed the v0.2 static and Kubernetes 1.36 live final gate; fixed CRD quadratic validation and Docker context regressions, aligned 0.2.0 metadata, passed API-backed conformance, dogfood, live upgrade, limited scale, and artifact checksum checks; recommendation is ship with known issues. |
 | 75 | done | Roadmap | v0.3 Roadmap Planning | `prompts/75-v0-3-roadmap-planning.md` | Created a gate-driven v0.3 roadmap and prioritized backlog covering durable tenancy, runner pools and leased remote agents, GitOps lineage, persisted supply-chain evidence, plugin configuration lifecycle, and measurable operational maturity with explicit scope guardrails. |
-| 76 | pending | v0.3 | v0.3 Implementation Plan | `prompts/76-v0-3-implementation-plan.md` |  |
+| 76 | done | v0.3 | v0.3 Implementation Plan | `prompts/76-v0-3-implementation-plan.md` | Published the v0.3 implementation plan with eight epics, 22 ordered work items, dependencies, acceptance tests, operational release gates and scope exclusions. |
 | 77 | pending | v0.3 | Organizations Data Model and Storage | `prompts/77-organizations-data-model-and-storage.md` |  |
 | 78 | pending | v0.3 | Teams, Memberships and Role Mapping | `prompts/78-teams-memberships-and-role-mapping.md` |  |
 | 79 | pending | v0.3 | Project Access Control Enforcement | `prompts/79-project-access-control-enforcement.md` |  |
