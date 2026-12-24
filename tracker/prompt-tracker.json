@@ -1,9 +1,9 @@
 {
   "project": "cloudivision",
   "created_at": "2026-08-21",
-  "updated_at": "2026-08-23T11:55:01Z",
+  "updated_at": "2026-12-24T15:53:16Z",
   "last_executed_prompt": 75,
-  "next_prompt": null,
+  "next_prompt": 76,
   "status_legend": {
     "done": "Prompt has been executed successfully.",
     "in_progress": "Prompt is currently being executed.",
@@ -695,6 +695,286 @@
       "status": "done",
       "notes": "Created a gate-driven v0.3 roadmap and prioritized backlog covering durable tenancy, runner pools and leased remote agents, GitOps lineage, persisted supply-chain evidence, plugin configuration lifecycle, and measurable operational maturity with explicit scope guardrails.",
       "executed_at": "2026-08-23T11:55:01Z"
+    },
+    {
+      "id": 76,
+      "title": "v0.3 Implementation Plan",
+      "phase": "v0.3",
+      "file": "prompts/76-v0-3-implementation-plan.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 77,
+      "title": "Organizations Data Model and Storage",
+      "phase": "v0.3",
+      "file": "prompts/77-organizations-data-model-and-storage.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 78,
+      "title": "Teams, Memberships and Role Mapping",
+      "phase": "v0.3",
+      "file": "prompts/78-teams-memberships-and-role-mapping.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 79,
+      "title": "Project Access Control Enforcement",
+      "phase": "v0.3",
+      "file": "prompts/79-project-access-control-enforcement.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 80,
+      "title": "Angular Organization and Team Management UI",
+      "phase": "v0.3",
+      "file": "prompts/80-angular-organization-and-team-management-ui.md",
+      "reasoning_level": "medium",
+      "status": "pending"
+    },
+    {
+      "id": 81,
+      "title": "RunnerPool CRD and Scheduling Model",
+      "phase": "v0.3",
+      "file": "prompts/81-runnerpool-crd-and-scheduling-model.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 82,
+      "title": "Kubernetes Runner Pool Implementation",
+      "phase": "v0.3",
+      "file": "prompts/82-kubernetes-runner-pool-implementation.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 83,
+      "title": "Remote Runner Agent Architecture",
+      "phase": "v0.3",
+      "file": "prompts/83-remote-runner-agent-architecture.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 84,
+      "title": "Remote Runner Registration and Token Rotation",
+      "phase": "v0.3",
+      "file": "prompts/84-remote-runner-registration-and-token-rotation.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 85,
+      "title": "Runner Labels, Matching and Assignment",
+      "phase": "v0.3",
+      "file": "prompts/85-runner-labels-matching-and-assignment.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 86,
+      "title": "Advanced GitOps Promotion Flow",
+      "phase": "v0.3",
+      "file": "prompts/86-advanced-gitops-promotion-flow.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 87,
+      "title": "Release Lineage and Environment History",
+      "phase": "v0.3",
+      "file": "prompts/87-release-lineage-and-environment-history.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 88,
+      "title": "Production Rollback Hardening",
+      "phase": "v0.3",
+      "file": "prompts/88-production-rollback-hardening.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 89,
+      "title": "Supply Chain Policy Enforcement",
+      "phase": "v0.3",
+      "file": "prompts/89-supply-chain-policy-enforcement.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 90,
+      "title": "Provenance and Attestation UI",
+      "phase": "v0.3",
+      "file": "prompts/90-provenance-and-attestation-ui.md",
+      "reasoning_level": "medium",
+      "status": "pending"
+    },
+    {
+      "id": 91,
+      "title": "Plugin System Hardening",
+      "phase": "v0.3",
+      "file": "prompts/91-plugin-system-hardening.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 92,
+      "title": "Provider Configuration UI",
+      "phase": "v0.3",
+      "file": "prompts/92-provider-configuration-ui.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 93,
+      "title": "Provider Health and Capability Checks",
+      "phase": "v0.3",
+      "file": "prompts/93-provider-health-and-capability-checks.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 94,
+      "title": "Template Marketplace / Internal Catalog",
+      "phase": "v0.3",
+      "file": "prompts/94-template-marketplace-internal-catalog.md",
+      "reasoning_level": "medium",
+      "status": "pending"
+    },
+    {
+      "id": 95,
+      "title": "Notification Rules and Routing",
+      "phase": "v0.3",
+      "file": "prompts/95-notification-rules-and-routing.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 96,
+      "title": "Audit Retention and Export Policies",
+      "phase": "v0.3",
+      "file": "prompts/96-audit-retention-and-export-policies.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 97,
+      "title": "Enterprise Installation Profiles",
+      "phase": "v0.3",
+      "file": "prompts/97-enterprise-installation-profiles.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 98,
+      "title": "High Availability and Controller Scaling",
+      "phase": "v0.3",
+      "file": "prompts/98-high-availability-and-controller-scaling.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 99,
+      "title": "Backup/Restore Automation",
+      "phase": "v0.3",
+      "file": "prompts/99-backup-restore-automation.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 100,
+      "title": "v0.3 Final Gate",
+      "phase": "v0.3",
+      "file": "prompts/100-v0-3-final-gate.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 101,
+      "title": "v0.4 Roadmap Planning",
+      "phase": "v0.4",
+      "file": "prompts/101-v0-4-roadmap-planning.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 102,
+      "title": "Hosted Control Plane Architecture",
+      "phase": "v0.4",
+      "file": "prompts/102-hosted-control-plane-architecture.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 103,
+      "title": "Tenant Isolation for Hosted SaaS Mode",
+      "phase": "v0.4",
+      "file": "prompts/103-tenant-isolation-for-hosted-saas-mode.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 104,
+      "title": "Billing and Plan Limits Design",
+      "phase": "v0.4",
+      "file": "prompts/104-billing-and-plan-limits-design.md",
+      "reasoning_level": "high",
+      "status": "pending"
+    },
+    {
+      "id": 105,
+      "title": "License and Edition Model",
+      "phase": "v0.4",
+      "file": "prompts/105-license-and-edition-model.md",
+      "reasoning_level": "medium",
+      "status": "pending"
+    },
+    {
+      "id": 106,
+      "title": "Multi-Cluster Execution Implementation",
+      "phase": "v0.4",
+      "file": "prompts/106-multi-cluster-execution-implementation.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 107,
+      "title": "Edge/Private Runner Mode",
+      "phase": "v0.4",
+      "file": "prompts/107-edge-private-runner-mode.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 108,
+      "title": "Advanced Policy Engine With External Integrations",
+      "phase": "v0.4",
+      "file": "prompts/108-advanced-policy-engine-with-external-integrations.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
+    },
+    {
+      "id": 109,
+      "title": "Public Documentation Site",
+      "phase": "v0.4",
+      "file": "prompts/109-public-documentation-site.md",
+      "reasoning_level": "medium",
+      "status": "pending"
+    },
+    {
+      "id": 110,
+      "title": "v0.4 Final Architecture Review",
+      "phase": "v0.4",
+      "file": "prompts/110-v0-4-final-architecture-review.md",
+      "reasoning_level": "xhigh",
+      "status": "pending"
     }
   ]
 }

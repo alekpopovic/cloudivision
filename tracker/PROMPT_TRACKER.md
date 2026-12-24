@@ -2,9 +2,9 @@
 
 Project: `cloudivision`
 Created at: `2026-08-21`
-Updated at: `2026-08-23T11:55:01Z`
+Updated at: `2026-12-24T15:53:16Z`
 Last executed prompt: `75`
-Next prompt: `None`
+Next prompt: `76`
 
 ## How to update
 
@@ -23,6 +23,46 @@ Replace `21` with the last prompt that was successfully executed.
 - `blocked` — Prompt cannot continue until a blocker is resolved.
 - `pending` — Prompt has not been executed yet.
 - `skipped` — Prompt was intentionally skipped.
+
+## Recommended reasoning levels
+
+| ID | Prompt | Reasoning level |
+|---:|---|---|
+| 76 | [v0.3 Implementation Plan](../prompts/76-v0-3-implementation-plan.md) | `high` |
+| 77 | [Organizations Data Model and Storage](../prompts/77-organizations-data-model-and-storage.md) | `high` |
+| 78 | [Teams, Memberships and Role Mapping](../prompts/78-teams-memberships-and-role-mapping.md) | `high` |
+| 79 | [Project Access Control Enforcement](../prompts/79-project-access-control-enforcement.md) | `xhigh` |
+| 80 | [Angular Organization and Team Management UI](../prompts/80-angular-organization-and-team-management-ui.md) | `medium` |
+| 81 | [RunnerPool CRD and Scheduling Model](../prompts/81-runnerpool-crd-and-scheduling-model.md) | `high` |
+| 82 | [Kubernetes Runner Pool Implementation](../prompts/82-kubernetes-runner-pool-implementation.md) | `high` |
+| 83 | [Remote Runner Agent Architecture](../prompts/83-remote-runner-agent-architecture.md) | `xhigh` |
+| 84 | [Remote Runner Registration and Token Rotation](../prompts/84-remote-runner-registration-and-token-rotation.md) | `xhigh` |
+| 85 | [Runner Labels, Matching and Assignment](../prompts/85-runner-labels-matching-and-assignment.md) | `high` |
+| 86 | [Advanced GitOps Promotion Flow](../prompts/86-advanced-gitops-promotion-flow.md) | `high` |
+| 87 | [Release Lineage and Environment History](../prompts/87-release-lineage-and-environment-history.md) | `high` |
+| 88 | [Production Rollback Hardening](../prompts/88-production-rollback-hardening.md) | `xhigh` |
+| 89 | [Supply Chain Policy Enforcement](../prompts/89-supply-chain-policy-enforcement.md) | `xhigh` |
+| 90 | [Provenance and Attestation UI](../prompts/90-provenance-and-attestation-ui.md) | `medium` |
+| 91 | [Plugin System Hardening](../prompts/91-plugin-system-hardening.md) | `high` |
+| 92 | [Provider Configuration UI](../prompts/92-provider-configuration-ui.md) | `high` |
+| 93 | [Provider Health and Capability Checks](../prompts/93-provider-health-and-capability-checks.md) | `high` |
+| 94 | [Template Marketplace / Internal Catalog](../prompts/94-template-marketplace-internal-catalog.md) | `medium` |
+| 95 | [Notification Rules and Routing](../prompts/95-notification-rules-and-routing.md) | `high` |
+| 96 | [Audit Retention and Export Policies](../prompts/96-audit-retention-and-export-policies.md) | `high` |
+| 97 | [Enterprise Installation Profiles](../prompts/97-enterprise-installation-profiles.md) | `high` |
+| 98 | [High Availability and Controller Scaling](../prompts/98-high-availability-and-controller-scaling.md) | `xhigh` |
+| 99 | [Backup/Restore Automation](../prompts/99-backup-restore-automation.md) | `high` |
+| 100 | [v0.3 Final Gate](../prompts/100-v0-3-final-gate.md) | `xhigh` |
+| 101 | [v0.4 Roadmap Planning](../prompts/101-v0-4-roadmap-planning.md) | `high` |
+| 102 | [Hosted Control Plane Architecture](../prompts/102-hosted-control-plane-architecture.md) | `xhigh` |
+| 103 | [Tenant Isolation for Hosted SaaS Mode](../prompts/103-tenant-isolation-for-hosted-saas-mode.md) | `xhigh` |
+| 104 | [Billing and Plan Limits Design](../prompts/104-billing-and-plan-limits-design.md) | `high` |
+| 105 | [License and Edition Model](../prompts/105-license-and-edition-model.md) | `medium` |
+| 106 | [Multi-Cluster Execution Implementation](../prompts/106-multi-cluster-execution-implementation.md) | `xhigh` |
+| 107 | [Edge/Private Runner Mode](../prompts/107-edge-private-runner-mode.md) | `xhigh` |
+| 108 | [Advanced Policy Engine With External Integrations](../prompts/108-advanced-policy-engine-with-external-integrations.md) | `xhigh` |
+| 109 | [Public Documentation Site](../prompts/109-public-documentation-site.md) | `medium` |
+| 110 | [v0.4 Final Architecture Review](../prompts/110-v0-4-final-architecture-review.md) | `xhigh` |
 
 ## Prompt status
 
@@ -104,3 +144,38 @@ Replace `21` with the last prompt that was successfully executed.
 | 73 | done | Examples | More Real-World Examples | `prompts/73-more-real-world-examples.md` | Added eight runnable application and release examples with tests, Dockerfiles where applicable, typed cloudivision resources, exact evaluation commands, documentation, and Go-example conformance coverage. |
 | 74 | done | Release | v0.2 Final Gate | `prompts/74-v0-2-final-gate.md` | Completed the v0.2 static and Kubernetes 1.36 live final gate; fixed CRD quadratic validation and Docker context regressions, aligned 0.2.0 metadata, passed API-backed conformance, dogfood, live upgrade, limited scale, and artifact checksum checks; recommendation is ship with known issues. |
 | 75 | done | Roadmap | v0.3 Roadmap Planning | `prompts/75-v0-3-roadmap-planning.md` | Created a gate-driven v0.3 roadmap and prioritized backlog covering durable tenancy, runner pools and leased remote agents, GitOps lineage, persisted supply-chain evidence, plugin configuration lifecycle, and measurable operational maturity with explicit scope guardrails. |
+| 76 | pending | v0.3 | v0.3 Implementation Plan | `prompts/76-v0-3-implementation-plan.md` |  |
+| 77 | pending | v0.3 | Organizations Data Model and Storage | `prompts/77-organizations-data-model-and-storage.md` |  |
+| 78 | pending | v0.3 | Teams, Memberships and Role Mapping | `prompts/78-teams-memberships-and-role-mapping.md` |  |
+| 79 | pending | v0.3 | Project Access Control Enforcement | `prompts/79-project-access-control-enforcement.md` |  |
+| 80 | pending | v0.3 | Angular Organization and Team Management UI | `prompts/80-angular-organization-and-team-management-ui.md` |  |
+| 81 | pending | v0.3 | RunnerPool CRD and Scheduling Model | `prompts/81-runnerpool-crd-and-scheduling-model.md` |  |
+| 82 | pending | v0.3 | Kubernetes Runner Pool Implementation | `prompts/82-kubernetes-runner-pool-implementation.md` |  |
+| 83 | pending | v0.3 | Remote Runner Agent Architecture | `prompts/83-remote-runner-agent-architecture.md` |  |
+| 84 | pending | v0.3 | Remote Runner Registration and Token Rotation | `prompts/84-remote-runner-registration-and-token-rotation.md` |  |
+| 85 | pending | v0.3 | Runner Labels, Matching and Assignment | `prompts/85-runner-labels-matching-and-assignment.md` |  |
+| 86 | pending | v0.3 | Advanced GitOps Promotion Flow | `prompts/86-advanced-gitops-promotion-flow.md` |  |
+| 87 | pending | v0.3 | Release Lineage and Environment History | `prompts/87-release-lineage-and-environment-history.md` |  |
+| 88 | pending | v0.3 | Production Rollback Hardening | `prompts/88-production-rollback-hardening.md` |  |
+| 89 | pending | v0.3 | Supply Chain Policy Enforcement | `prompts/89-supply-chain-policy-enforcement.md` |  |
+| 90 | pending | v0.3 | Provenance and Attestation UI | `prompts/90-provenance-and-attestation-ui.md` |  |
+| 91 | pending | v0.3 | Plugin System Hardening | `prompts/91-plugin-system-hardening.md` |  |
+| 92 | pending | v0.3 | Provider Configuration UI | `prompts/92-provider-configuration-ui.md` |  |
+| 93 | pending | v0.3 | Provider Health and Capability Checks | `prompts/93-provider-health-and-capability-checks.md` |  |
+| 94 | pending | v0.3 | Template Marketplace / Internal Catalog | `prompts/94-template-marketplace-internal-catalog.md` |  |
+| 95 | pending | v0.3 | Notification Rules and Routing | `prompts/95-notification-rules-and-routing.md` |  |
+| 96 | pending | v0.3 | Audit Retention and Export Policies | `prompts/96-audit-retention-and-export-policies.md` |  |
+| 97 | pending | v0.3 | Enterprise Installation Profiles | `prompts/97-enterprise-installation-profiles.md` |  |
+| 98 | pending | v0.3 | High Availability and Controller Scaling | `prompts/98-high-availability-and-controller-scaling.md` |  |
+| 99 | pending | v0.3 | Backup/Restore Automation | `prompts/99-backup-restore-automation.md` |  |
+| 100 | pending | v0.3 | v0.3 Final Gate | `prompts/100-v0-3-final-gate.md` |  |
+| 101 | pending | v0.4 | v0.4 Roadmap Planning | `prompts/101-v0-4-roadmap-planning.md` |  |
+| 102 | pending | v0.4 | Hosted Control Plane Architecture | `prompts/102-hosted-control-plane-architecture.md` |  |
+| 103 | pending | v0.4 | Tenant Isolation for Hosted SaaS Mode | `prompts/103-tenant-isolation-for-hosted-saas-mode.md` |  |
+| 104 | pending | v0.4 | Billing and Plan Limits Design | `prompts/104-billing-and-plan-limits-design.md` |  |
+| 105 | pending | v0.4 | License and Edition Model | `prompts/105-license-and-edition-model.md` |  |
+| 106 | pending | v0.4 | Multi-Cluster Execution Implementation | `prompts/106-multi-cluster-execution-implementation.md` |  |
+| 107 | pending | v0.4 | Edge/Private Runner Mode | `prompts/107-edge-private-runner-mode.md` |  |
+| 108 | pending | v0.4 | Advanced Policy Engine With External Integrations | `prompts/108-advanced-policy-engine-with-external-integrations.md` |  |
+| 109 | pending | v0.4 | Public Documentation Site | `prompts/109-public-documentation-site.md` |  |
+| 110 | pending | v0.4 | v0.4 Final Architecture Review | `prompts/110-v0-4-final-architecture-review.md` |  |

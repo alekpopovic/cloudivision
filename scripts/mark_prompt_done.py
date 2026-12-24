@@ -42,6 +42,12 @@ def render_tracker_md(tr):
     ]
     for k, v in tr.get('status_legend', {}).items():
         lines.append(f'- `{k}` — {v}')
+    recommendations = [p for p in tr['prompts'] if p.get('reasoning_level')]
+    if recommendations:
+        lines += ['', '## Recommended reasoning levels', '',
+                  '| ID | Prompt | Reasoning level |', '|---:|---|---|']
+        for p in recommendations:
+            lines.append(f"| {p['id']} | [{p['title']}](../{p['file']}) | `{p['reasoning_level']}` |")
     lines += ['', '## Prompt status', '', '| ID | Status | Phase | Title | File | Notes |', '|---:|---|---|---|---|---|']
     for item in tr.get('prompts', []):
         notes = (item.get('notes') or '').replace('|', '\\|')
