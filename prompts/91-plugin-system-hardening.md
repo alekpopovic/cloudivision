@@ -1,5 +1,7 @@
 # 91. Plugin System Hardening
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **91**.
 
 ```text

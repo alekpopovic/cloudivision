@@ -1,5 +1,7 @@
 # 90. Provenance and Attestation UI
 
+**Recommended reasoning level:** `medium`
+
 Copy this prompt into Codex when the tracker reaches prompt **90**.
 
 ```text

@@ -1,5 +1,7 @@
 # 77. Organizations Data Model and Storage
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **77**.
 
 ```text

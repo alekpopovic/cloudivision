@@ -1,5 +1,7 @@
 # 89. Supply Chain Policy Enforcement
 
+**Recommended reasoning level:** `xhigh`
+
 Copy this prompt into Codex when the tracker reaches prompt **89**.
 
 ```text

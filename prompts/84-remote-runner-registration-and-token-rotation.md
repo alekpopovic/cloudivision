@@ -1,5 +1,7 @@
 # 84. Remote Runner Registration and Token Rotation
 
+**Recommended reasoning level:** `xhigh`
+
 Copy this prompt into Codex when the tracker reaches prompt **84**.
 
 ```text

@@ -1,5 +1,7 @@
 # 85. Runner Labels, Matching and Assignment
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **85**.
 
 ```text

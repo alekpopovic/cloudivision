@@ -1,5 +1,7 @@
 # 93. Provider Health and Capability Checks
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **93**.
 
 ```text

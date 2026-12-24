@@ -1,5 +1,7 @@
 # 80. Angular Organization and Team Management UI
 
+**Recommended reasoning level:** `medium`
+
 Copy this prompt into Codex when the tracker reaches prompt **80**.
 
 ```text

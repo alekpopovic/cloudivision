@@ -1,5 +1,7 @@
 # 106. Multi-Cluster Execution Implementation
 
+**Recommended reasoning level:** `xhigh`
+
 Copy this prompt into Codex when the tracker reaches prompt **106**.
 
 ```text

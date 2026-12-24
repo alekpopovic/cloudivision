@@ -1,5 +1,7 @@
 # 94. Template Marketplace / Internal Catalog
 
+**Recommended reasoning level:** `medium`
+
 Copy this prompt into Codex when the tracker reaches prompt **94**.
 
 ```text

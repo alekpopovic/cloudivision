@@ -1,5 +1,7 @@
 # 104. Billing and Plan Limits Design
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **104**.
 
 ```text

@@ -1,5 +1,7 @@
 # 97. Enterprise Installation Profiles
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **97**.
 
 ```text

@@ -1,5 +1,7 @@
 # 82. Kubernetes Runner Pool Implementation
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **82**.
 
 ```text

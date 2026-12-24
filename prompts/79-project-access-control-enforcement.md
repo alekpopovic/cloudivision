@@ -1,5 +1,7 @@
 # 79. Project Access Control Enforcement
 
+**Recommended reasoning level:** `xhigh`
+
 Copy this prompt into Codex when the tracker reaches prompt **79**.
 
 ```text

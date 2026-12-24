@@ -1,5 +1,7 @@
 # 83. Remote Runner Agent Architecture
 
+**Recommended reasoning level:** `xhigh`
+
 Copy this prompt into Codex when the tracker reaches prompt **83**.
 
 ```text

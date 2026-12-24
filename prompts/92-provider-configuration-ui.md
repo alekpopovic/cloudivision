@@ -1,5 +1,7 @@
 # 92. Provider Configuration UI
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **92**.
 
 ```text

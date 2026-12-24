@@ -1,5 +1,7 @@
 # 105. License and Edition Model
 
+**Recommended reasoning level:** `medium`
+
 Copy this prompt into Codex when the tracker reaches prompt **105**.
 
 ```text

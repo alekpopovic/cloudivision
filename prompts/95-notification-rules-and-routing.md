@@ -1,5 +1,7 @@
 # 95. Notification Rules and Routing
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **95**.
 
 ```text

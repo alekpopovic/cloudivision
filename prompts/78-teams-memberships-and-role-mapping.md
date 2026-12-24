@@ -1,5 +1,7 @@
 # 78. Teams, Memberships and Role Mapping
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **78**.
 
 ```text

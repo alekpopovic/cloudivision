@@ -1,5 +1,7 @@
 # 109. Public Documentation Site
 
+**Recommended reasoning level:** `medium`
+
 Copy this prompt into Codex when the tracker reaches prompt **109**.
 
 ```text

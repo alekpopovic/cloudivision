@@ -1,5 +1,7 @@
 # 88. Production Rollback Hardening
 
+**Recommended reasoning level:** `xhigh`
+
 Copy this prompt into Codex when the tracker reaches prompt **88**.
 
 ```text

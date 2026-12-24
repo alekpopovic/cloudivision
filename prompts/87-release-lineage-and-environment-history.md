@@ -1,5 +1,7 @@
 # 87. Release Lineage and Environment History
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **87**.
 
 ```text

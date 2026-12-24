@@ -1,5 +1,7 @@
 # 76. v0.3 Implementation Plan
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **76**.
 
 ```text

@@ -1,5 +1,7 @@
 # 107. Edge/Private Runner Mode
 
+**Recommended reasoning level:** `xhigh`
+
 Copy this prompt into Codex when the tracker reaches prompt **107**.
 
 ```text

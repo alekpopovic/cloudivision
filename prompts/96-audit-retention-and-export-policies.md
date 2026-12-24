@@ -1,5 +1,7 @@
 # 96. Audit Retention and Export Policies
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **96**.
 
 ```text

@@ -1,5 +1,7 @@
 # 108. Advanced Policy Engine With External Integrations
 
+**Recommended reasoning level:** `xhigh`
+
 Copy this prompt into Codex when the tracker reaches prompt **108**.
 
 ```text

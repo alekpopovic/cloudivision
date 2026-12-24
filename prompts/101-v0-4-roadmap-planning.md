@@ -1,5 +1,7 @@
 # 101. v0.4 Roadmap Planning
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **101**.
 
 ```text

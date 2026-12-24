@@ -1,5 +1,7 @@
 # 110. v0.4 Final Architecture Review
 
+**Recommended reasoning level:** `xhigh`
+
 Copy this prompt into Codex when the tracker reaches prompt **110**.
 
 ```text

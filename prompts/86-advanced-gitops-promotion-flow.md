@@ -1,5 +1,7 @@
 # 86. Advanced GitOps Promotion Flow
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **86**.
 
 ```text

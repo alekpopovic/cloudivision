@@ -1,5 +1,7 @@
 # 99. Backup/Restore Automation
 
+**Recommended reasoning level:** `high`
+
 Copy this prompt into Codex when the tracker reaches prompt **99**.
 
 ```text

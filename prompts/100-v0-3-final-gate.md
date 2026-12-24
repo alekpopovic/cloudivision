@@ -1,5 +1,7 @@
 # 100. v0.3 Final Gate
 
+**Recommended reasoning level:** `xhigh`
+
 Copy this prompt into Codex when the tracker reaches prompt **100**.
 
 ```text
